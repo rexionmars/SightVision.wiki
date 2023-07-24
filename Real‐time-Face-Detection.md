@@ -56,8 +56,7 @@ def findFaces(self, img, draw=True):
         Find faces in an image and return the bbox info
         :param img: Image to find the faces in.
         :param draw: Flag to draw the output on the image.
-        :return: Image with or without drawings.
-                 Bounding Box list.
+        :return: Image with or without drawings. Bounding Box list.
         """
 
         imgRGB = cv2.cvtColor(img, cv2.COLOR_BGR2RGB)
