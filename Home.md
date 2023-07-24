@@ -8,4 +8,4 @@ SightVision is a powerful Computer Vision library that provides various methods 
 
 ## Documentation
 <a href="https://github.com/rexionmars/SightVision/wiki/Modules-Documentaion-%5BEN%E2%80%90US%5D">EN-US</a><br>
-<a href="https://github.com/rexionmars/SightVision/wiki/Modules-Documentaion-%5BPT%E2%80%90BR%5D">EN-US</a>
+<a href="https://github.com/rexionmars/SightVision/wiki/Modules-Documentaion-%5BPT%E2%80%90BR%5D">PT-BR</a>
