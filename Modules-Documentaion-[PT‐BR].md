@@ -4,7 +4,7 @@ Bem-vindo à Documentação dos Módulos do nosso projeto! Aqui, você encontrar
 
 ## Detecção de Rosto em Tempo Real
 
-Nosso módulo de Detecção de Rosto em Tempo Real utiliza algoritmos de ponta para detectar e rastrear rostos em imagens e vídeos com impressionante velocidade e precisão. Se você está construindo um sistema de reconhecimento facial ou analisando expressões faciais, este módulo fornece a base de que você precisa.
+Nosso módulo de Detecção de Rosto em Tempo Real utiliza algoritmos de ponta para detectar e rastrear rostos em imagens e vídeos com impressionante velocidade e precisão. Se você está construindo um sistema de reconhecimento facial ou analisando expressões faciais, este módulo fornece a base de que você precisa. [Documentação Completa](https://github.com/rexionmars/SightVision/wiki/Real%E2%80%90time-Face-Detection)
 
 ## FPS (Quadros por Segundo)
 
