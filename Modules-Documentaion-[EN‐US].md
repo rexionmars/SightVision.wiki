@@ -4,7 +4,7 @@ Welcome to the Modules Documentation for our project! Here, you will find detail
 
 ## Real-time Face Detection
 
-Our Real-time Face Detection module utilizes cutting-edge algorithms to detect and track faces in images and videos with impressive speed and accuracy. Whether you're building a face recognition system or analyzing facial expressions, this module provides the foundation you need.
+Our Real-time Face Detection module utilizes cutting-edge algorithms to detect and track faces in images and videos with impressive speed and accuracy. Whether you're building a face recognition system or analyzing facial expressions, this module provides the foundation you need. [Full documentation](https://github.com/rexionmars/SightVision/wiki/Real%E2%80%90time-Face-Detection)
 
 ## FPS (Frames Per Second)
 
