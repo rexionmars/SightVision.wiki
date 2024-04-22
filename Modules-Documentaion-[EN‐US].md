@@ -45,7 +45,7 @@ cap = cv2.VideoCapture(0)
 detector = PoseDetector()
 while True:
     success, frame = cap.read()
-    img = detector.find_pose(img)
+    img = detector.find_pose(frame)
     lmList, bboxInfo = detector.find_position(img, bboxWithHands=False)
     if bboxInfo:
         center = bboxInfo["center"]
@@ -76,7 +76,7 @@ def main():
 
     while True:
         success, frame = cap.read()
-        img, faces = detector.findface_mesh(img)
+        img, faces = detector.findface_mesh(frame)
 
         if faces:
             print(faces[0])
